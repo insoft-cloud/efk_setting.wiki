@@ -29,3 +29,15 @@ tag name을 복사하여 아래쪽에
       tag syslog
     </source>
 ```
+
+```
+Kibana에서 특정 Log보기
+Kibana 접속하여 Management-Index Patterns-Create index pattern 을 클릭 후 
+index-name을 "logstash-"입력 후 Next를 클릭 후
+Time Filter field name을 "@timestamp" 선택 후 Create index pattern을 클릭합니다.
+
+Discover로 가시면 로그 정보를 확인 할 수 있는데, 특정 로그만 보고 싶을 때는
+Available fields 목록에서 원하는 항목에 마우스를 가져가면 add 라는 항목이 생기는데, 클릭하시면 됩니다.
+(Ex. 호스트 별로 MESSAGE를 보고 싶을 때 - "_HOSTNAME" add, "MESSAGE" add 클릭하면 호스트별로 MESSAGE 볼수 있습니다.)
+```
+
