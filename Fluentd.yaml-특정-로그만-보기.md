@@ -16,3 +16,16 @@ tag name을 복사하여 아래쪽에
 **을 tag 명으로 바꾸면 특정 로그만 가져 올 수 있습니다.
 (Ex. match salt)
 ```
+
+```
+원하는 로그가 Examlple 없으면 아래와 같이 만들어서
+    # Example:
+    <source>
+      @id syslog
+      @type tail
+      format syslog
+      path /var/log/syslog
+      pos_file /var/log/syslog.pos
+      tag syslog
+    </source>
+```
